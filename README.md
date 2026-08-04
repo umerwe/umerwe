@@ -94,26 +94,17 @@ Full-Stack Developer with **2+ years of experience** specializing in system desi
 
 ## 🚀 Featured Projects
 
-### 🏢 Ajar — Enterprise Rental Ecosystem
-`Next.js · Node.js · Redis · Docker · Socket.io · Stripe · MongoDB · BullMQ`
-- Engineered end-to-end **Stripe payment orchestration** (refunds, holds/captures, payouts) with BullMQ background job queues, cutting API response times by **2–4s (2–3× faster)**.
-- Built a large-scale rental marketplace with a **recursive dynamic form engine** supporting parent-child-grandchild field dependencies with full backend validation.
-- Implemented **Stripe Connect** payout flow with a multi-unit pricing engine (hourly/daily/monthly/yearly), granular RBAC, and OAuth + OTP-based 2FA.
-- Containerized with Docker and deployed via Nginx reverse proxy + CI/CD, with Redis caching, SSR, and full **English/Arabic (i18n) RTL** support.
+**🏢 Ajar — Enterprise Rental Ecosystem**
+Large-scale rental marketplace with end-to-end Stripe payment orchestration, BullMQ job queues, and full i18n (EN/AR RTL) support.
+`Next.js · NestJS · Redis · Docker · Socket.io · Stripe · MongoDB`
 
-### 🏆 Evalo — Competition Evaluation Platform
+**🏆 Evalo — Competition Evaluation Platform**
+Video-submission platform with AWS S3 direct uploads, automated evaluator distribution, and a tamper-proof server-side scoring rubric.
 `Next.js · TypeScript · Node.js · MongoDB · AWS S3`
-- Implemented an **AWS S3 direct-upload pipeline** with presigned URLs for reliable high-volume video submissions, bypassing server bottlenecks and size-limit failures.
-- Architected an **automated evaluator distribution system** allocating each submission to three independent reviewers in real-time.
-- Built a **tamper-proof server-side weighted rubric** across 10 scoring criteria, ensuring 100% evaluation integrity against client-side manipulation.
-- Reduced load times with Next.js image optimization, a multi-role dashboard, and a real-time analytics leaderboard.
 
-### 🎓 eSchool — School Management System
-`MERN Stack · AI Integration · Stripe`
-- Developed a centralized **AI-intelligence layer** across all dashboards to synthesize academic data into predictive analytics and high-impact summaries.
-- Optimized database performance by **80%** using strategic MongoDB indexing and aggregation pipelines for academic and financial reporting.
-- Engineered automated **Stripe fee billing**, idle-detection session expiration, and JWT-based route protection for sensitive academic records.
-- Designed a **quad-dashboard system** (Admin, Teacher, Student, Parent) with dynamic class/section structuring.
+**🎓 eSchool — School Management System**
+MERN school platform with an AI-intelligence layer, Stripe fee billing, and a quad-dashboard system for Admin/Teacher/Student/Parent.
+`MERN · AI Integration · Stripe`
 
 ---
 
