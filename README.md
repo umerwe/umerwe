@@ -76,38 +76,6 @@ Full-Stack Developer with **2+ years of experience** specializing in system desi
 
 ---
 
-## 💼 Experience
-
-### Full-Stack Developer — DCodax Technologies `On-Site`
-`July 2025 – Present`
-- Architected full-stack platforms using **NestJS, PostgreSQL, Prisma ORM, and Next.js (SSR)**; managed complete server deployment on VPS environments.
-- Implemented **Redis caching** and **BullMQ** background job queues, reducing API response times by **~60%**, and engineered real-time features with **Socket.io, FCM, and automated Stripe payment orchestration**.
-- Reviewed team code to eliminate critical bugs, enforcing **TypeScript strict mode** and modular architecture; leveraged AI-assisted workflows to accelerate feature delivery.
-
-### Full-Stack Developer — Freelance / Independent
-`May 2023 – June 2025`
-- Independently designed, architected, and built **15+ full-stack applications** from scratch with custom design systems — covering all UI/UX, system design, and cloud infrastructure without pre-built UI kits.
-- Integrated **Stripe, Firebase, AWS S3, Cloudinary, and FCM** with JWT authentication, Redux Persist, and MongoDB aggregation pipelines for complex data reporting.
-- Built secure RESTful APIs with **RBAC** and achieved **90+ Lighthouse** performance scores.
-
----
-
-## 🚀 Featured Projects
-
-**🏢 Ajar — Enterprise Rental Ecosystem**
-Large-scale rental marketplace with end-to-end Stripe payment orchestration, BullMQ job queues, and full i18n (EN/AR RTL) support.
-`Next.js · NestJS · Redis · Docker · Socket.io · Stripe · MongoDB`
-
-**🏆 Evalo — Competition Evaluation Platform**
-Video-submission platform with AWS S3 direct uploads, automated evaluator distribution, and a tamper-proof server-side scoring rubric.
-`Next.js · TypeScript · Node.js · MongoDB · AWS S3`
-
-**🎓 eSchool — School Management System**
-MERN school platform with an AI-intelligence layer, Stripe fee billing, and a quad-dashboard system for Admin/Teacher/Student/Parent.
-`MERN · AI Integration · Stripe`
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -124,16 +92,9 @@ MERN school platform with an AI-intelligence layer, Stripe fee billing, and a qu
 
 ---
 
-## 🎓 Education
-
-**Virtual University of Pakistan** — B.S. in Computer Science
-`Sep 2021 – Mar 2026`
-
----
-
 ## 💬 Let's Connect
 
-Whether you're looking for a collaborator on an open-source project, a freelance full-stack engineer, or want to discuss system design and architecture — my inbox is open.
+Whether you're looking for a collaborator on an open-source project, a freelance full-stack developer, or want to discuss system design and architecture — my inbox is open.
 
 <div align="center">
 
