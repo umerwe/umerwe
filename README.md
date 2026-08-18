@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/umerwe/umerwe/main/header.svg" width="100%" alt="Umer Farooq Shahi - Full Stack Engineer"/>
+<img src="https://raw.githubusercontent.com/umerwe/umerwe/main/header.svg" width="100%" alt="Umer Farooq Shahi - Full Stack Developer"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=Full-Stack+Engineer+%E2%80%A2+NestJS+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;PostgreSQL+%E2%80%A2+Prisma+%E2%80%A2+Redis+%E2%80%A2+Building+scalable+backends+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%E2%80%A2+NestJS+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;PostgreSQL+%E2%80%A2+Prisma+%E2%80%A2+Redis+%E2%80%A2+Building+scalable+backends+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <br/>
 
