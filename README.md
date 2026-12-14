@@ -1,51 +1,88 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/umerwe/umerwe/main/header.svg" width="100%" alt="Umer Farooq Shahi - Full-Stack Developer"/>
 
-  <p>
-    <strong>Full-Stack Developer</strong> • Distributed Backends, Real-Time Systems & AI Pipelines<br/>
-    Islamabad, Pakistan
-  </p>
+  <!-- Animated Wave Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:00D9FF&height=170&section=header&text=Umer%20Farooq%20Shahi&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20Distributed%20Backends%20%26%20AI%20Systems&descSize=16&descAlignY=60&descColor=E2E8F0" width="100%" alt="Umer Farooq Shahi"/>
 
-  <p>
-    <a href="https://umerfarooqshahi.vercel.app/">Portfolio</a> •
-    <a href="https://www.linkedin.com/in/umer-farooq-shahi-914ba0253/">LinkedIn</a> •
-    <a href="mailto:umershahi.dev@gmail.com">umershahi.dev@gmail.com</a>
-  </p>
+  <!-- Dynamic Typing Tagline -->
+  <a href="https://umerfarooqshahi.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=680&lines=Node.js+%E2%80%A2+TypeScript+%E2%80%A2+Python+%26+FastAPI;PostgreSQL+(pgvector)+%E2%80%A2+Redis+%E2%80%A2+RabbitMQ;LangGraph+Agents+%26+LiveKit+Real-Time+Voice;Monolith-First+MVPs+%E2%86%92+Scalable+Microservices" alt="Typing SVG" />
+  </a>
+
+  <br/><br/>
+
+  <!-- Sleek Action Links -->
+  <a href="https://umerfarooqshahi.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=0F172A" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/umer-farooq-shahi-914ba0253/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:umershahi.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
 </div>
 
 ---
 
-Full-Stack Developer building production web applications, real-time messaging backends, and AI orchestration services. Currently working as a **Software Engineer at Zaryans Consulting** (previously MERN Stack Developer at DCodax Technologies), with hands-on experience taking systems from database schema design to containerized VPS deployments.
+### `01.` About
 
-I favor monolith-first MVPs that cleanly evolve into microservices when load demands it, strict TypeScript across the stack, and pragmatic tooling over hype.
+Full-Stack Developer in **Islamabad, Pakistan**, building production web platforms, real-time messaging architectures, and AI orchestration services. Currently working as a **Software Engineer at Zaryans Consulting** (previously MERN Stack Developer at DCodax Technologies).
 
-### Selected Engineering Work
-
-* **[EVO AI](https://github.com/umerwe)** — Automated HR screening and live AI voice interview SaaS. Architected a microservices backend combining **Node.js**, **Python (FastAPI, LangChain, LangGraph)**, and **LiveKit** for real-time voice interviews, backed by **PostgreSQL (`pgvector`)**, **RabbitMQ**, and **Paddle** billing.
-* **[Ajar](https://github.com/umerwe)** — Multi-zone rental and booking marketplace with English/Arabic RTL support. Built custom authentication security (2FA, rate limiting, resend flows), a recursive dynamic form engine, geospatial polygon zones, **Stripe Connect** wallet orchestration, and **Socket.io** real-time updates on **Node.js**, **Express**, **Redis**, and **MongoDB**.
-* **[Evalo](https://github.com/umerwe)** — Automated competition evaluation platform handling direct-to-**AWS S3** presigned video uploads, automated three-reviewer assignment queues, and live aggregation leaderboards (**Next.js**, **Node.js**, **MongoDB**).
-* **[eSchool](https://github.com/umerwe)** — Multi-role school management platform featuring **Stripe** webhook billing, indexed **MongoDB** aggregation reporting, and a **Gemini API** parent query assistant.
-
-### Core Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Backend & APIs** | Node.js, Express.js, TypeScript, Python, FastAPI, Socket.io, REST |
-| **Frontend** | React.js, Next.js, Tailwind CSS, Shadcn/ui, Redux Toolkit, TanStack Query |
-| **Data & Messaging** | PostgreSQL (`pgvector`), Prisma ORM, MongoDB, Mongoose, Redis, BullMQ, RabbitMQ |
-| **AI & Voice** | LangChain, LangGraph, LiveKit, OpenAI / Gemini / Groq APIs, Vercel AI SDK |
-| **Infrastructure** | Docker, Docker Compose, Nginx, Ubuntu VPS, AWS (S3, EC2), Prometheus, Grafana |
-
-### Engineering Focus
-
-* **Backend & Systems:** Designing idempotent webhook handlers, queue-backed background workers, role-based access control (RBAC), and low-latency WebSocket architectures.
-* **AI in Production:** Moving beyond simple prompt wrappers into stateful **LangGraph** workflows, semantic search with `pgvector`, and low-latency voice agents.
-* **Testing & Reliability:** Writing automated unit and end-to-end API test suites (**Vitest**, **Supertest**) and monitoring production services with **Prometheus** and **Grafana**.
+* **Architecture Mindset:** Monolith-first MVPs that cleanly split into microservices when load demands it.
+* **Production Craft:** Strict TypeScript, idempotent webhook pipelines, queue-backed background workers, and containerized Linux deployments.
+* **AI Engineering:** Stateful **LangGraph** workflows, semantic retrieval with `pgvector`, and low-latency **LiveKit** voice agents.
 
 ---
 
+### `02.` Selected Engineering Work
+
+| Project | Architecture & Engineering Highlights | Core Stack |
+| :--- | :--- | :--- |
+| **EVO AI** | Automated HR screening & live AI voice interview SaaS. Microservices splitting core APIs from Python AI/voice workers with event-driven queues and Paddle billing. | `Node.js` `Python` `LangGraph` `LiveKit` `pgvector` `RabbitMQ` |
+| **Ajar** | Multi-zone rental & booking marketplace (EN/AR RTL). Custom auth security (2FA, rate limiting), recursive dynamic forms, geospatial polygons, & Stripe Connect wallets. | `Next.js` `Node.js` `Express` `Redis` `Socket.io` `MongoDB` |
+| **Evalo** | Automated competition evaluation platform with direct-to-S3 presigned video uploads, automated 3-reviewer assignment queues, and live leaderboards. | `Next.js` `TypeScript` `Node.js` `AWS S3` `MongoDB` |
+| **eSchool** | Multi-role school management system featuring Stripe webhook billing, indexed MongoDB aggregation reporting, and a Gemini-powered parent assistant. | `React` `Redux Toolkit` `Node.js` `Stripe` `Gemini API` |
+
+---
+
+### `03.` Tech Stack
+
+**Backend & AI Orchestration**
+<br/>
+![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express.js](https://img.shields.io/badge/Express.js-1E293B?style=flat-square&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=009688)
+![Socket.io](https://img.shields.io/badge/Socket.io-1E293B?style=flat-square&logo=socketdotio&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain_%26_LangGraph-1E293B?style=flat-square&logo=chainlink&logoColor=00D9FF)
+
+**Frontend**
+<br/>
+![React](https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-1E293B?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwind-css&logoColor=38B2AC)
+![Shadcn/ui](https://img.shields.io/badge/Shadcn%2Fui-1E293B?style=flat-square&logo=radixui&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-1E293B?style=flat-square&logo=redux&logoColor=764ABC)
+![React Query](https://img.shields.io/badge/TanStack_Query-1E293B?style=flat-square&logo=reactquery&logoColor=FF4154)
+
+**Databases, Queues & Infra**
+<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_%2B_pgvector-1E293B?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Prisma](https://img.shields.io/badge/Prisma-1E293B?style=flat-square&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-1E293B?style=flat-square&logo=mongodb&logoColor=47A248)
+![Redis](https://img.shields.io/badge/Redis_%26_BullMQ-1E293B?style=flat-square&logo=redis&logoColor=DC382D)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1E293B?style=flat-square&logo=rabbitmq&logoColor=FF6600)
+![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=2496ED)
+![AWS](https://img.shields.io/badge/AWS_(S3_/_EC2)-1E293B?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![Nginx](https://img.shields.io/badge/Nginx-1E293B?style=flat-square&logo=nginx&logoColor=009639)
+![Prometheus](https://img.shields.io/badge/Prometheus_%26_Grafana-1E293B?style=flat-square&logo=prometheus&logoColor=E6522C)
+
+---
+
+### `04.` Activity
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umerwe&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/umerwe/umerwe/main/footer.svg" width="100%" alt="footer"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umerwe&bg_color=0D1117&color=00D9FF&line=0284C7&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
 </div>
