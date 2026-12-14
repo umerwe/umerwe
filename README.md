@@ -1,112 +1,51 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/umerwe/umerwe/main/header.svg" width="100%" alt="Umer Farooq Shahi - Full-Stack Developer"/>
 
-<img src="https://raw.githubusercontent.com/umerwe/umerwe/main/header.svg" width="100%" alt="Umer Farooq Shahi - Full Stack Developer"/>
+  <p>
+    <strong>Full-Stack Developer</strong> • Distributed Backends, Real-Time Systems & AI Pipelines<br/>
+    Islamabad, Pakistan
+  </p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%E2%80%A2+NestJS+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;PostgreSQL+%E2%80%A2+Prisma+%E2%80%A2+Redis+%E2%80%A2+Building+scalable+backends+%F0%9F%9A%80)](https://git.io/typing-svg)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umer-farooq-shahi-914ba0253/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umershahi.dev@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umerwe)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black)](https://umerfarooqshahi.vercel.app/)
-
+  <p>
+    <a href="https://umerfarooqshahi.vercel.app/">Portfolio</a> •
+    <a href="https://www.linkedin.com/in/umer-farooq-shahi-914ba0253/">LinkedIn</a> •
+    <a href="mailto:umershahi.dev@gmail.com">umershahi.dev@gmail.com</a>
+  </p>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+Full-Stack Developer building production web applications, real-time messaging backends, and AI orchestration services. Currently working as a **Software Engineer at Zaryans Consulting** (previously MERN Stack Developer at DCodax Technologies), with hands-on experience taking systems from database schema design to containerized VPS deployments.
 
-```typescript
-const umer: Developer = {
-  name:        "Umer Farooq Shahi",
-  role:        "Full-Stack Developer",
-  location:    "Islamabad, Pakistan 🇵🇰",
-  experience:  "2+ years",
-  focus:       ["System Design", "Scalable Backends", "Real-Time Systems", "AI Integration"],
-  stack:       ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "Prisma", "Docker", "Redis"],
-  currentRole: "Full-Stack Developer @ DCodax Technologies",
-  philosophy:  "Write code that your future self will thank you for.",
-};
-```
+I favor monolith-first MVPs that cleanly evolve into microservices when load demands it, strict TypeScript across the stack, and pragmatic tooling over hype.
 
-Full-Stack Developer with **2+ years of experience** specializing in system design and scalable backend architecture using **NestJS** and **PostgreSQL**. Proficient in Prisma ORM, database optimization, real-time systems, and AI integration — from database schemas to pixel-perfect interfaces.
+### Selected Engineering Work
 
-- 🔭 Currently building with **NestJS, PostgreSQL, Prisma, and Next.js (SSR)**
-- ⚡ Focused on real-time systems, caching strategies, and query/API optimization
-- 🐳 Comfortable across **Docker, Nginx, CI/CD pipelines, and VPS deployment**
-- 🧠 Big believer in clean architecture, AI-assisted workflows, and shipping with confidence
-- 🤝 Open to remote collaborations, freelance work, and open source contributions
+* **[EVO AI](https://github.com/umerwe)** — Automated HR screening and live AI voice interview SaaS. Architected a microservices backend combining **Node.js**, **Python (FastAPI, LangChain, LangGraph)**, and **LiveKit** for real-time voice interviews, backed by **PostgreSQL (`pgvector`)**, **RabbitMQ**, and **Paddle** billing.
+* **[Ajar](https://github.com/umerwe)** — Multi-zone rental and booking marketplace with English/Arabic RTL support. Built custom authentication security (2FA, rate limiting, resend flows), a recursive dynamic form engine, geospatial polygon zones, **Stripe Connect** wallet orchestration, and **Socket.io** real-time updates on **Node.js**, **Express**, **Redis**, and **MongoDB**.
+* **[Evalo](https://github.com/umerwe)** — Automated competition evaluation platform handling direct-to-**AWS S3** presigned video uploads, automated three-reviewer assignment queues, and live aggregation leaderboards (**Next.js**, **Node.js**, **MongoDB**).
+* **[eSchool](https://github.com/umerwe)** — Multi-role school management platform featuring **Stripe** webhook billing, indexed **MongoDB** aggregation reporting, and a **Gemini API** parent query assistant.
 
----
+### Core Stack
 
-## 🛠️ Tech Stack
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend & APIs** | Node.js, Express.js, TypeScript, Python, FastAPI, Socket.io, REST |
+| **Frontend** | React.js, Next.js, Tailwind CSS, Shadcn/ui, Redux Toolkit, TanStack Query |
+| **Data & Messaging** | PostgreSQL (`pgvector`), Prisma ORM, MongoDB, Mongoose, Redis, BullMQ, RabbitMQ |
+| **AI & Voice** | LangChain, LangGraph, LiveKit, OpenAI / Gemini / Groq APIs, Vercel AI SDK |
+| **Infrastructure** | Docker, Docker Compose, Nginx, Ubuntu VPS, AWS (S3, EC2), Prometheus, Grafana |
 
-### Languages & Frameworks
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+### Engineering Focus
 
-### Databases, ORM & Queues
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-DA2222?style=for-the-badge&logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### Styling & UI
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![ShadCN/UI](https://img.shields.io/badge/ShadCN%2FUI-000000?style=for-the-badge&logo=radix-ui&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-
-### Cloud, DevOps & Integrations
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+* **Backend & Systems:** Designing idempotent webhook handlers, queue-backed background workers, role-based access control (RBAC), and low-latency WebSocket architectures.
+* **AI in Production:** Moving beyond simple prompt wrappers into stateful **LangGraph** workflows, semantic search with `pgvector`, and low-latency voice agents.
+* **Testing & Reliability:** Writing automated unit and end-to-end API test suites (**Vitest**, **Supertest**) and monitoring production services with **Prometheus** and **Grafana**.
 
 ---
-
-## 📊 GitHub Stats
 
 <div align="center">
-
-<br/>
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=umerwe&theme=tokyonight&hide_border=true)
-
-<br/>
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=umerwe&theme=tokyo-night&hide_border=true&area=true)
-
-</div>
-
----
-
-## 💬 Let's Connect
-
-Whether you're looking for a collaborator on an open-source project, a freelance full-stack developer, or want to discuss system design and architecture — my inbox is open.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umer-farooq-shahi-914ba0253/)
-[![Email](https://img.shields.io/badge/Drop_me_an_email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umershahi.dev@gmail.com)
-
-<br/>
-
-![Visitor Count](https://komarev.com/ghpvc/?username=umerwe&label=Profile+Views&color=00D9FF&style=flat-square)
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/umerwe/umerwe/main/footer.svg" width="100%" alt="footer"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umerwe&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/umerwe/umerwe/main/footer.svg" width="100%" alt="footer"/>
 </div>
