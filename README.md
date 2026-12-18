@@ -84,13 +84,5 @@ Full-Stack Developer in **Islamabad, Pakistan**, building production web platfor
 ### `04.` Activity
 
 <div align="center">
-  <a href="https://github.com/umerwe?tab=repositories">
-    <img src="https://img.shields.io/github/followers/umerwe?label=Followers&style=for-the-badge&logo=github&color=0284C7&labelColor=1E293B" alt="Followers"/>
-  </a>
-  <a href="https://github.com/umerwe?tab=repositories">
-    <img src="https://img.shields.io/github/stars/umerwe?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=00D9FF&labelColor=1E293B" alt="Stars"/>
-  </a>
-  <a href="https://github.com/umerwe?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repos-Browse-0284C7?style=for-the-badge&logo=github&labelColor=1E293B" alt="Repositories"/>
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umerwe&bg_color=0D1117&color=00D9FF&line=0284C7&point=FFFFFF&area=true&hide_border=true&hide_title=true&height=200&days=31" width="70%" alt="Contribution Graph"/>
 </div>
