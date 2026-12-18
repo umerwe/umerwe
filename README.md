@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- Animated Wave Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:00D9FF&height=170&section=header&text=Umer%20Farooq%20Shahi&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20Distributed%20Backends%20%26%20AI%20Systems&descSize=16&descAlignY=60&descColor=E2E8F0" width="100%" alt="Umer Farooq Shahi"/>
+  <h1>Umer Farooq Shahi</h1>
+  <h3>Full-Stack Developer | Distributed Backends &amp; AI Systems</h3>
 
   <!-- Dynamic Typing Tagline -->
   <a href="https://umerfarooqshahi.vercel.app/">
@@ -84,4 +84,5 @@ Full-Stack Developer in **Islamabad, Pakistan**, building production web platfor
 ### `04.` Activity
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=umerwe&theme=dark&hide_border=true" width="100%" alt="GitHub Streak"/></div>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umerwe&bg_color=0D1117&color=00D9FF&line=0284C7&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+</div>
